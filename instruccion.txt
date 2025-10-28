@@ -1,0 +1,52 @@
+1) Ejercicios Fáciles
+
+
+1.1) Pide dos números y muestra cuál es mayor.
+
+1.2) Pide un nombre y muestra "Hola, [nombre]".
+
+1.3) Comprueba si un número es par o impar.
+
+1.4) Calcula el área de un triángulo con base y altura.
+
+1.5) Convierte grados Celsius a Fahrenheit.
+
+------------------------------------------------------------------------
+
+2) Ejercicios Medianos
+
+2.1) Crea una función que reciba dos números y retorne su promedio.
+
+2.2) Cuenta cuántas vocales tiene una palabra.
+
+2.3) Muestra los números del 1 al 50 usando un ciclo.
+
+2.4) Crea una función que reciba un array y retorne el mayor número.
+
+2.5) Cuenta cuántos números pares hay en un array.
+
+2.6) Crea una función que indique si un número es primo.
+
+----------------------------------------
+
+3) Ejercicios Medio-Difícil
+
+3.1) Simula un cajero: resta del saldo el monto ingresado si hay suficiente dinero.
+
+3.2) Calcula la factorial de un número con una función.
+
+3.3) Encuentra los elementos repetidos en un array.
+
+3.4) Transforma una frase para que cada palabra empiece con mayúscula.
+
+3.5) Busca un elemento específico en un array de objetos.
+
+-------------------------
+
+4) Ejercicios Difíciles
+
+4.1) Simula un sistema de login con 3 intentos máximos.
+
+4.2) Convierte un número decimal a binario sin .toString(2).
+
+4.3) Implementa un juego piedra-papel-tijeras contra la computadora.
